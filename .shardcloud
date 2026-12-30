@@ -1,0 +1,6 @@
+DISPLAY_NAME=Umami
+DESCRIPTION=Privacy-friendly website analytics — visitors, pages, sources, events and campaigns in real time, without cookies. An open-source alternative to Google Analytics.
+MEMORY=512
+VERSION=24.15.0
+LANGUAGE=node
+CUSTOM_COMMAND=bash install.sh && bash start.sh
